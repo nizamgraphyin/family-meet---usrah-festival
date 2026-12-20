@@ -114,7 +114,7 @@ input.ctr{text-align:center;padding:0}
 <script>
 (function(){
   /* ---- Google Sheet: paste your Apps Script web-app URL (ends in /exec). See usrah-sheet-script.gs ---- */
-  var SHEET_URL='https://script.google.com/macros/s/AKfycbxvsBMk7VtHrqEKDSAzuJWqIpQxhHZoPZxl2w8YcC14POxpmUhhnqtbMcgOxNib9kEdHw/exec';
+  var SHEET_URL='https://script.google.com/macros/s/AKfycbyo398V-rzMKLUg4PPIBsCWyuXU-nMZj21bQtakXgjcwKaX1KvD1h7u50KWW7sqLSd4Kw/exec';
   var card=document.getElementById('card'),pages=[1,2,3,4].map(function(n){return document.getElementById('pg'+n)}),cur=1;
   function send(form,d){if(!SHEET_URL)return;var p=new URLSearchParams();p.set('form',form);for(var k in d)p.set(k,d[k]||'');try{fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:p}).catch(function(){})}catch(e){}}
   function show(n,push){cur=n;pages.forEach(function(p,i){p.className='pg'+(i+1<n?' past':i+1>n?' next':'');p.inert=(i+1!==n)});closeDD();
